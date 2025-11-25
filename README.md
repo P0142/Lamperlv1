@@ -1,7 +1,7 @@
 
 Lamperl is a Linux agent for the Adaptix C2 written in Perl. It was created as a learning project and to gain experience developing for the Adaptix framework, and is documented more thoroughly in the following blog post.
 
-http;//
+[https://p0142.github.io/posts/lamperlv1/](https://p0142.github.io/posts/lamperlv1/)
 
 I wouldn't actually use this in its current state, there's a lot of debug printing that exists to showcase how the traffic it's sending looks and how the communication flow works.
 
